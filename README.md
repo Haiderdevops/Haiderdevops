@@ -1,207 +1,111 @@
-<div align="center">
+<p align="center">
+  <a href="https://haiderdevops.vercel.app">
+    <img src="https://haiderdevops.vercel.app/opengraph-image" alt="Haider, Senior DevOps & Platform Engineer, portfolio card" width="100%">
+  </a>
+</p>
 
-# Haider
+<h1 align="center">Haider</h1>
 
-**Senior DevOps & Platform Engineer**
+<p align="center">
+  <b>Senior DevOps &amp; Platform Engineer</b><br>
+  Cloud Infrastructure · Kubernetes · GitOps · DevSecOps<br>
+  <sub>Lahore, Pakistan · 4+ years</sub>
+</p>
 
-Cloud Infrastructure · Kubernetes · GitOps · DevSecOps
+<h3 align="center">Engineering the infrastructure behind modern software.</h3>
 
-Designing infrastructure that scales. Building systems that stay reliable.
+<p align="center">
+  I design, automate, and operate secure, scalable cloud infrastructure. My work focuses on Kubernetes, infrastructure as code, GitOps, and production reliability across multi-cloud environments.
+</p>
 
-<br/>
-
-[![Email](https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:haiderdevops14@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-111111?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923266044442)
-
-</div>
-
----
-
-## Engineering at the infrastructure layer.
-
-Senior DevOps Engineer with 4+ years of hands-on experience designing,
-deploying, securing, and operating production infrastructure across
-AWS, Microsoft Azure, and Google Cloud Platform.
-
-I specialize in Kubernetes orchestration, infrastructure as code,
-cloud-native architecture, GitOps, automated delivery pipelines,
-secure networking, and production observability.
-
-My work focuses on solving infrastructure problems at their root:
-reducing operational overhead, eliminating configuration drift,
-improving deployment reliability, and building platforms that
-engineering teams can confidently depend on.
+<p align="center">
+  <a href="https://haiderdevops.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" height="28"></a>
+  <a href="mailto:haiderdevops14@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="28"></a>
+  <a href="https://wa.me/923266044442"><img src="https://img.shields.io/badge/WhatsApp-111111?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" height="28"></a>
+</p>
 
 ---
 
-## Engineering impact
+### Impact
 
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <h1>4+</h1>
-      <b>Years</b>
-      <br/>
-      <sub>Production experience</sub>
-    </td>
-    <td align="center" width="25%">
-      <h1>70%</h1>
-      <b>Faster provisioning</b>
-      <br/>
-      <sub>Infrastructure automation</sub>
-    </td>
-    <td align="center" width="25%">
-      <h1>50%</h1>
-      <b>Lower MTTR</b>
-      <br/>
-      <sub>Incident recovery</sub>
-    </td>
-    <td align="center" width="25%">
-      <h1>70%</h1>
-      <b>Less configuration drift</b>
-      <br/>
-      <sub>Infrastructure as Code</sub>
-    </td>
-  </tr>
-</table>
+- **4+ years** of professional DevOps experience
+- **70%** reduction in infrastructure deployment time
+- **50%** reduction in mean time to recovery (MTTR)
+- **70%** reduction in configuration drift errors
 
----
+### About
 
-## Technical ecosystem
+- 4+ years designing, deploying, securing and maintaining cloud infrastructure across AWS, Azure and Google Cloud.
+- Expertise in Kubernetes orchestration, infrastructure as code, automated CI/CD pipelines, GitOps, secure hybrid networking and production observability.
+- Focused on reliable infrastructure that reduces operational complexity, improves deployment confidence and helps engineering teams ship efficiently.
 
-### 01 — Cloud Infrastructure
+### Featured work
 
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp,linux&theme=dark" />
+- **[02 · Production Kubernetes Platform](https://haiderdevops.vercel.app/projects/production-kubernetes-platform)** · *Flagship*<br>
+  Zero-downtime rolling updates and automated pod autoscaling
+- **[01 · Multi-Cloud Infrastructure Automation](https://haiderdevops.vercel.app/projects/multi-cloud-infrastructure-automation)**<br>
+  70% reduction in infrastructure deployment time
+- **[03 · Multi-Environment CI/CD Platform](https://haiderdevops.vercel.app/projects/multi-environment-cicd-platform)**<br>
+  Improved deployment consistency and operational reliability
+- **[04 · Production Observability & Reliability](https://haiderdevops.vercel.app/projects/production-observability-reliability)**<br>
+  50% reduction in MTTR
+- **[05 · Secure Hybrid Cloud Networking](https://haiderdevops.vercel.app/projects/secure-hybrid-cloud-networking)**<br>
+  strongSwan IPsec · Amazon VPC · IAM
+- **[06 · Infrastructure Standardization](https://haiderdevops.vercel.app/projects/infrastructure-standardization)**<br>
+  70% reduction in configuration drift errors
 
-| Platform | Services & capabilities |
-| :--- | :--- |
-| Amazon Web Services | EC2, EKS, ECS, S3, RDS, VPC, IAM, CloudWatch, Amplify |
-| Microsoft Azure | AKS, Virtual Machines, Azure DevOps |
-| Google Cloud | Google Kubernetes Engine, Cloud Infrastructure |
-| DigitalOcean | Cloud infrastructure |
-| Hetzner | Cloud infrastructure |
-| Linux | Server administration, networking, infrastructure operations |
+<sub>Full case studies at <a href="https://haiderdevops.vercel.app">haiderdevops.vercel.app</a></sub>
 
-### 02 — Kubernetes & Container Orchestration
+### Experience
 
-<img src="https://skillicons.dev/icons?i=kubernetes,docker&theme=dark" />
+**Senior DevOps Engineer · ZAPTA Technologies**<br>
+<sub>Oct 2025 – Present · Lahore</sub>
 
-<img src="https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white" />
-<img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white" />
-<img src="https://img.shields.io/badge/Amazon_EKS-232F3E?style=flat-square&logo=amazoneks&logoColor=white" />
-<img src="https://img.shields.io/badge/Azure_AKS-0078D4?style=flat-square&logo=kubernetes&logoColor=white" />
-<img src="https://img.shields.io/badge/Google_GKE-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
+- Standardized multi-cloud infrastructure delivery across AWS and Azure using modular Terraform, reducing infrastructure deployment time by 70%.
+- Orchestrated production Kubernetes workloads using EKS, AKS, Helm and Argo CD, enabling zero-downtime rolling updates and automated pod autoscaling.
+- Built centralized telemetry with Prometheus, Grafana, CloudWatch and ELK, reducing mean time to recovery by 50%.
 
-- Production Kubernetes deployments and workload orchestration.
-- Managed Kubernetes environments across EKS, AKS, and GKE.
-- Helm-based application packaging and release management.
-- GitOps-driven continuous deployment using Argo CD.
-- Rolling deployments and automated workload scaling.
-- Container image optimization and registry management.
-- Kubernetes ingress and secure application exposure.
-- Containerized application lifecycle management.
-- Environment-specific application configuration.
+**DevOps Engineer · Code to Kloud**<br>
+<sub>Jul 2022 – Oct 2025 · Lahore</sub>
 
-### 03 — Infrastructure as Code
+- Designed automated release pipelines with rollback mechanisms.
+- Refactored legacy infrastructure into version-controlled Terraform modules, reducing configuration drift errors by 70%.
+- Implemented IAM role-based access policies across AWS.
 
-<img src="https://skillicons.dev/icons?i=terraform,bash,python&theme=dark" />
+### Tech stack
 
-- Reusable and modular Terraform infrastructure.
-- Version-controlled infrastructure provisioning.
-- Multi-cloud infrastructure standardization.
-- Environment-specific infrastructure configuration.
-- Configuration drift prevention.
-- Automated infrastructure lifecycle management.
-- Infrastructure code reviews and engineering standards.
-- Shell and Python-based operational automation.
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,kubernetes,docker,terraform,bash,python,linux,git,githubactions,jenkins,prometheus,grafana,elasticsearch,nginx&perline=8" alt="AWS, Azure, Google Cloud, Kubernetes, Docker, Terraform, Bash, Python, Linux, Git, GitHub Actions, Jenkins, Prometheus, Grafana, Elasticsearch, Nginx" height="96">
+</p>
 
-### 04 — CI/CD & GitOps
+- **Cloud:** AWS (EC2, EKS, ECS, S3, RDS, VPC, IAM, Amplify) · Azure (AKS, Virtual Machines) · Google Cloud (GKE) · DigitalOcean · Hetzner
+- **Kubernetes & containers:** Kubernetes · Docker · Helm · Argo CD · Nginx Ingress
+- **IaC & automation:** Terraform · Bash · Python · Linux · Git
+- **CI/CD:** GitHub Actions · Jenkins · Azure DevOps Pipelines · Argo CD
+- **Observability:** Prometheus · Grafana · Elasticsearch · Logstash · Kibana · AWS CloudWatch · Datadog
+- **Networking & security:** strongSwan · IPsec · Nginx · SSL/TLS · IAM · RBAC · SonarQube · PCI-DSS · DevSecOps
 
-<img src="https://skillicons.dev/icons?i=githubactions,jenkins,git,github&theme=dark" />
+### Principles
 
-<img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white" />
-<img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white" />
-<img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white" />
+Automation first · Infrastructure as Code · GitOps · Security by design · Reliability · Observability · Least privilege · Simplicity · Documentation
 
-- Multi-environment CI/CD pipelines.
-- Automated build, testing, and deployment workflows.
-- Continuous integration and continuous delivery.
-- Development, UAT, and production release management.
-- GitOps-based Kubernetes deployments.
-- Automated quality and security gates.
-- Rollback strategies and deployment recovery.
-- Container build and publishing workflows.
+<details>
+<summary><b>Certifications &amp; education</b></summary>
+<br>
 
-### 05 — Observability & Reliability
+**Certifications**
 
-<img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch&theme=dark" />
+- API Security for PCI Compliance
+- Cloud Development Environments for Platform Engineering
+- API Security Fundamentals
+- Introduction to Platform Engineering
 
-<img src="https://img.shields.io/badge/CloudWatch-232F3E?style=flat-square&logo=amazoncloudwatch&logoColor=white" />
-<img src="https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white" />
-<img src="https://img.shields.io/badge/Logstash-005571?style=flat-square&logo=logstash&logoColor=white" />
-<img src="https://img.shields.io/badge/Kibana-005571?style=flat-square&logo=kibana&logoColor=white" />
+**Education**
 
-- Centralized metrics collection and monitoring.
-- Infrastructure and application dashboards.
-- Prometheus-based metric scraping.
-- Centralized logging with the ELK Stack.
-- Production alerting and incident response.
-- Root-cause analysis and incident investigation.
-- Mean time to recovery optimization.
-- Operational runbooks and disaster recovery documentation.
+- BS Computer Science, Lahore Garrison University · CGPA 3.39/4.00
 
-### 06 — Networking & DevSecOps
-
-<img src="https://skillicons.dev/icons?i=nginx,linux&theme=dark" />
-
-<img src="https://img.shields.io/badge/IPsec-VPN-111111?style=flat-square" />
-<img src="https://img.shields.io/badge/strongSwan-Network_Security-111111?style=flat-square" />
-<img src="https://img.shields.io/badge/SSL%2FTLS-Encryption-111111?style=flat-square" />
-<img src="https://img.shields.io/badge/PCI--DSS-Compliance-111111?style=flat-square" />
-
-- Cloud networking and VPC architecture.
-- IPsec site-to-site VPN configuration using strongSwan.
-- Secure connectivity between cloud environments and data centers.
-- Identity and access management.
-- Role-based access control and least-privilege policies.
-- Encryption at rest and in transit.
-- Nginx ingress and reverse proxy configuration.
-- SSL/TLS, rate limiting, and edge security.
-- Static code analysis and pipeline security integration.
-- DevSecOps practices and compliance-oriented infrastructure.
+</details>
 
 ---
 
-## Infrastructure architecture
-
-A representative cloud-native delivery architecture,
-illustrating the engineering patterns I work with.
-
-```mermaid
-flowchart TD
-    DEV["Engineering Team"] --> GIT["Git Repository"]
-    GIT --> CI["CI Pipeline"]
-    CI --> TEST["Testing & Quality Gates"]
-    TEST --> SEC["Security Analysis"]
-    SEC --> BUILD["Container Build"]
-    BUILD --> REG["Container Registry"]
-    REG --> CD["Argo CD / GitOps"]
-
-    IAC["Terraform Modules"] --> CLOUD["Cloud Infrastructure"]
-    CLOUD --> K8S
-
-    CD --> K8S["Kubernetes Cluster"]
-
-    USER["Application Traffic"] --> ING["Nginx Ingress / TLS"]
-    ING --> K8S
-
-    K8S --> API["Application Services"]
-    K8S --> WORKER["Background Workloads"]
-
-    API --> DB["Managed Database"]
-
-    K8S --> PROM["Prometheus"]
-    K8S --> ELK["Centralized Logging"]
-    PROM --> GRAF["Grafana"]
-    GRAF --> OPS["Operations & Incident Response"]
-    ELK --> OPS
+<p align="center"><i>Automate the predictable. Engineer for the unexpected.</i></p>
